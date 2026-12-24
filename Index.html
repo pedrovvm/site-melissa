@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Melissa ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #10070d;
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+header {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: radial-gradient(circle, #741c40, #10070d);
+}
+
+h1 {
+    color: #ffb5ca;
+    font-size: 42px;
+    margin: 25px;
+}
+
+h2 {
+    color: #ff9dbb;
+    margin-bottom: 25px;
+}
+
+p {
+    color: #f5dce5;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.heart {
+    font-size: 75px;
+    animation: pulse 1.5s infinite;
+}
+
+button {
+    background: #a51d48;
+    color: white;
+    border: 1px solid #ff9dbb;
+    border-radius: 30px;
+    padding: 15px 25px;
+    font-size: 16px;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+section {
+    padding: 70px 22px;
+}
+
+.card {
+    background: #26131e;
+    border: 1px solid #71334d;
+    border-radius: 20px;
+    padding: 25px;
+    max-width: 480px;
+    margin: auto;
+}
+
+.card p {
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.final {
+    display: none;
+    color: #ffb5ca;
+    font-size: 22px;
+    line-height: 1.9;
+    margin-top: 30px;
+}
+
+footer {
+    padding: 30px;
+    color: #c58b9f;
+}
+
+@keyframes pulse {
+    50% { transform: scale(1.2); }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="heart">❤️</div>
+
+    <h1>Melissa</h1>
+
+    <p>
+        Fiz uma surpresa especialmente para você.
+        <br><br>
+        Tenho algumas coisas que quero te dizer.
+    </p>
+
+    <button onclick="document.getElementById('carta').scrollIntoView({behavior:'smooth'})">
+        Abra sua surpresa 💌
+    </button>
+</header>
+
+<section id="carta">
+    <h2>Uma carta para você</h2>
+
+    <div class="card">
+        <p>
+            Melissa, talvez eu não consiga explicar
+            tudo o que sinto por você,
+            mas quero tentar.
+        </p>
+
+        <p>
+            Você se tornou alguém muito especial
+            na minha vida. Seu jeito, suas conversas,
+            suas brincadeiras e cada pequeno momento
+            fazem diferença nos meus dias.
+        </p>
+
+        <p>
+            Eu gosto de ter você por perto,
+            de conversar com você e de imaginar
+            tudo que ainda podemos viver juntos.
+        </p>
+
+        <p>
+            Não quero que você precise duvidar
+            do que sinto. Quero demonstrar isso
+            nas minhas atitudes, no meu carinho
+            e no respeito que tenho por você.
+        </p>
+
+        <p>
+            Não prometo ser perfeito, mas prometo
+            ser verdadeiro e fazer o possível
+            para construir algo bonito ao seu lado.
+        </p>
+
+        <p>
+            Quero continuar conhecendo você,
+            criando lembranças e vivendo momentos
+            que façam nossa história valer a pena.
+        </p>
+
+        <p style="color:#ff9dbb;">
+            Te amo demaisssss ❤️
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Se eu pudesse escolher...</h2>
+
+    <div class="card">
+        <p style="text-align:center;">
+            Entre tantas pessoas e tantos caminhos,
+            eu escolheria continuar conhecendo você.
+        </p>
+
+        <p style="text-align:center;">
+            Sei que você não quer namorar por enquanto,
+            mas pode ter certeza que quando você quiser 
+            eu vou estar aqui.
+            Se não qusier vou continuar te amando muito.
+        </p>
+    </div>
+</section>
+
+<section style="background:linear-gradient(#351020,#10070d);">
+
+    <div class="heart">💗</div>
+
+    <h2>Uma última surpresa...</h2>
+
+    <p>
+        Melissa, espero que você consiga
+        sentir um pouquinho do carinho
+        que coloquei em cada palavra.
+    </p>
+
+    <button onclick="mostrarMensagem()">
+        Clique aqui ❤️
+    </button>
+
+    <div class="final" id="final">
+        Eu amo ter você na minha vida!
+
+        <br><br>
+
+        Gosto muito de você, Melissa.
+
+        <br><br>
+
+        Quero você nos meus planos,
+        nos meus momentos e na minha história.
+
+        <br><br>
+
+        ❤️ Vou continaur te pertubando kkkkkk❤️
+    </div>
+
+</section>
+
+<footer>
+    Feito especialmente para Melissa.
+    <br><br>
+    Com carinho ❤️
+</footer>
+
+<script>
+function mostrarMensagem() {
+    const mensagem = document.getElementById("final");
+
+    mensagem.style.display = "block";
+
+    mensagem.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+</script>
+
+</body>
+</html>
